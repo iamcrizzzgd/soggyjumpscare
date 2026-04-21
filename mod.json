@@ -1,0 +1,21 @@
+{
+  "geode": "5.6.1",
+  "gd": {
+    "win": "2.2081"
+  },
+  "id": "crizzzgd.soggy-jumpscare",
+  "name": "Soggy Jumpscare",
+  "version": "v1.0.0",
+  "developer": "crizzzgd",
+  "description": "soggy",
+  "dependencies": {
+    "geode.node-ids": ">=v1.23.3"
+  },
+  "resources": {
+    "files": [
+      "resources/SJ_SoggyCat.png",
+    	"resources/jumpscare.ogg",
+      "resources/honk.ogg"
+    ]
+  }
+}
