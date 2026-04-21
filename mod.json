@@ -4,13 +4,13 @@
     "win": "2.2081"
   },
   "id": "crizzzgd.soggy-jumpscare",
-  "name": "Soggy Jumpscare",
-  "version": "v1.0.0",
+  "name": "Soggy Welcome 'Jumpscare'",
+  "version": "v0.0.1-alpha.2",
   "developer": "crizzzgd",
-  "description": "soggy",
-  "dependencies": {
-    "geode.node-ids": ">=v1.23.3"
-  },
+  "description": "Soggy will welcome you with a jumpscare",
+  "links": {
+    "source": "https://github.com/iamcrizzzgd/soggyjumpscare"},
+  "tags": ["joke"],
   "resources": {
     "files": [
       "resources/SJ_SoggyCat.png",
